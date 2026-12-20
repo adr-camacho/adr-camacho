@@ -4,11 +4,11 @@ Desarrollador en transición hacia seguridad ofensiva y operaciones de red team.
 
 ## En lo que estoy trabajando
 
-| Repositorio | Descripción |
-|---|---|
-| [RedTeam-Ops-Roadmap](https://github.com/adr-camacho/RedTeam-Ops-Roadmap) | Metodologías de ataque en Active Directory orientadas a la certificación CRTO |
-| [Maldev-Academy](https://github.com/adr-camacho/Maldev-Academy) | Solución modular en Visual Studio con DLLs independientes para cifrado, memoria, tokens, procesos, payloads y más |
-| [RedTeam-Tools](https://github.com/adr-camacho/RedTeam-Tools) | Herramientas ofensivas propias desarrolladas en C para Windows x64 |
+| Repositorio | Descripción | Estado |
+|---|---|---|
+| [RedTeam-Ops-Roadmap](https://github.com/adr-camacho/RedTeam-Ops-Roadmap) | Metodologías de ataque en Active Directory orientadas a la certificación CRTO | Documentación |
+| [Maldev-Academy](https://github.com/adr-camacho/Maldev-Academy) | Solución modular en Visual Studio con DLLs independientes para cifrado, memoria, tokens, procesos, payloads y más | En desarrollo |
+| [RedTeam-Tools](https://github.com/adr-camacho/RedTeam-Tools) | Herramientas ofensivas propias desarrolladas en C para Windows x64 | En desarrollo |
 
 ## Stack
 
